@@ -5,6 +5,9 @@ description: "You'll eventually pull through. Right?"
 tags: ["JEE", "retrospective"]
 ---
 
+![To future JEE aspirants](/JEE.jpg)
+
+
 For those who’re going to appear next year and beyond,
 
 Dear JEE aspirants, congrats! you’ve entered your JEE phase!
