@@ -1,4 +1,5 @@
 ---
+image: "/JEE.jpg"
 title: "To future JEE aspirants"
 date: 2026-11-27T13:00:00+05:30
 description: "You'll eventually pull through. Right?"
