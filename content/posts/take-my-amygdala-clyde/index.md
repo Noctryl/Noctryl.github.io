@@ -1,8 +1,13 @@
 ---
 title: "take my amygdala, Clyde"
+image: "/depressed.webp"
 date: 2026-12-14T00:00:00+05:30
 description: "I’m a deranged teenager singing high in the night"
 draft: false
+---
+
+![take my amygdala, Clyde](/depressed.webp)
+
 ---
 
 Deranged
